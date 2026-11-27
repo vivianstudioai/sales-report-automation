@@ -1,0 +1,90 @@
+date,region,product,qty,unit_price
+2026-11-18,Cairo,Desk lamp,4,120
+2026-11-17,Giza,Desk lamp,4,120
+2026-11-20,Giza,Desk lamp,1,120
+2026-11-19,Alexandria,Pen set,1,20
+2026-11-17,Alexandria,Backpack,1,160
+2026-11-17,Cairo,Notebook,2,45
+2026-11-21,Giza,Notebook,3,45
+2026-11-17,Alexandria,Backpack,4,160
+2026-11-19,Alexandria,Notebook,5,45
+2026-11-22,Alexandria,Notebook,5,45
+2026-11-21,Cairo,Backpack,6,160
+2026-11-19,Cairo,Mouse,4,90
+2026-11-22,Alexandria,Desk lamp,5,120
+2026-11-20,Cairo,Pen set,6,20
+2026-11-21,Cairo,Mouse,5,90
+2026-11-22,Alexandria,Pen set,5,20
+2026-11-22,Cairo,Mouse,2,90
+2026-11-17,Giza,Backpack,5,160
+2026-11-17,Cairo,Backpack,2,160
+2026-11-17,Cairo,Notebook,2,45
+2026-11-18,Giza,Notebook,1,45
+2026-11-22,Giza,Desk lamp,5,120
+2026-11-17,Giza,Pen set,6,20
+2026-11-16,Cairo,Notebook,5,45
+2026-11-22,Giza,Backpack,1,160
+2026-11-21,Giza,Mouse,5,90
+2026-11-22,Cairo,Pen set,4,20
+2026-11-16,Cairo,Notebook,5,45
+2026-11-20,Alexandria,Mouse,4,90
+2026-11-17,Cairo,Pen set,1,20
+2026-11-17,Cairo,Pen set,3,20
+2026-11-20,Cairo,Notebook,2,45
+2026-11-16,Cairo,Desk lamp,3,120
+2026-11-19,Giza,Desk lamp,5,120
+2026-11-19,Cairo,Backpack,5,160
+2026-11-16,Alexandria,Backpack,6,160
+2026-11-22,Cairo,Notebook,2,45
+2026-11-19,Giza,Desk lamp,6,120
+2026-11-19,Cairo,Backpack,5,160
+2026-11-16,Alexandria,Pen set,1,20
+2026-11-16,Alexandria,Backpack,6,160
+2026-11-20,Alexandria,Desk lamp,2,120
+2026-11-20,Giza,Mouse,3,90
+2026-11-16,Alexandria,Backpack,6,160
+2026-11-22,Giza,Pen set,2,20
+2026-11-20,Alexandria,Backpack,3,160
+2026-11-22,Cairo,Desk lamp,4,120
+2026-11-21,Cairo,Pen set,1,20
+2026-11-18,Giza,Backpack,1,160
+2026-11-18,Alexandria,Notebook,5,45
+2026-11-17,Giza,Notebook,6,45
+2026-11-18,Cairo,Backpack,6,160
+2026-11-20,Cairo,Desk lamp,5,120
+2026-11-19,Alexandria,Notebook,4,45
+2026-11-21,Cairo,Pen set,4,20
+2026-11-16,Cairo,Mouse,5,90
+2026-11-21,Cairo,Notebook,3,45
+2026-11-19,Alexandria,Desk lamp,1,120
+2026-11-21,Giza,Pen set,1,20
+2026-11-18,Giza,Notebook,3,45
+2026-11-20,Alexandria,Backpack,5,160
+2026-11-20,Alexandria,Desk lamp,1,120
+2026-11-22,Alexandria,Desk lamp,1,120
+2026-11-20,Alexandria,Mouse,1,90
+2026-11-17,Giza,Desk lamp,4,120
+2026-11-22,Giza,Pen set,5,20
+2026-11-20,Cairo,Mouse,4,90
+2026-11-19,Giza,Desk lamp,5,120
+2026-11-20,Giza,Desk lamp,3,120
+2026-11-18,Giza,Mouse,6,90
+2026-11-20,Giza,Backpack,6,160
+2026-11-16,Cairo,Backpack,2,160
+2026-11-16,Alexandria,Mouse,2,90
+2026-11-22,Alexandria,Desk lamp,4,120
+2026-11-18,Alexandria,Notebook,4,45
+2026-11-20,Alexandria,Notebook,3,45
+2026-11-22,Cairo,Notebook,4,45
+2026-11-18,Cairo,Desk lamp,1,120
+2026-11-16,Alexandria,Mouse,4,90
+2026-11-22,Cairo,Pen set,5,20
+2026-11-16,Alexandria,Notebook,4,45
+2026-11-16,Cairo,Desk lamp,1,120
+2026-11-20,Cairo,Backpack,1,160
+2026-11-19,Cairo,Backpack,6,160
+2026-11-19,Alexandria,Desk lamp,3,120
+2026-11-21,Giza,Mouse,3,90
+2026-11-22,Cairo,Mouse,3,90
+2026-11-17,Giza,Pen set,1,20
+2026-11-18,Alexandria,Mouse,5,90
