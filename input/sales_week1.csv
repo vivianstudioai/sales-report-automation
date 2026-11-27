@@ -1,0 +1,75 @@
+date,region,product,qty,unit_price
+2026-11-08,Giza,Mouse,4,90
+2026-11-08,Alexandria,Mouse,2,90
+2026-11-08,Alexandria,Pen set,4,20
+2026-11-08,Cairo,Mouse,1,90
+2026-11-04,Cairo,Desk lamp,1,120
+2026-11-08,Alexandria,Mouse,6,90
+2026-11-06,Giza,Notebook,4,45
+2026-11-07,Cairo,Mouse,5,90
+2026-11-08,Alexandria,Notebook,1,45
+2026-11-02,Cairo,Notebook,2,45
+2026-11-02,Giza,Mouse,3,90
+2026-11-06,Cairo,Desk lamp,5,120
+2026-11-07,Giza,Pen set,4,20
+2026-11-07,Cairo,Notebook,4,45
+2026-11-05,Alexandria,Backpack,1,160
+2026-11-04,Cairo,Backpack,5,160
+2026-11-02,Cairo,Backpack,5,160
+2026-11-05,Cairo,Notebook,3,45
+2026-11-02,Cairo,Desk lamp,6,120
+2026-11-03,Cairo,Notebook,1,45
+2026-11-05,Alexandria,Desk lamp,4,120
+2026-11-02,Alexandria,Desk lamp,6,120
+2026-11-08,Alexandria,Pen set,3,20
+2026-11-02,Giza,Backpack,3,160
+2026-11-05,Cairo,Notebook,2,45
+2026-11-07,Cairo,Pen set,1,20
+2026-11-05,Giza,Notebook,2,45
+2026-11-03,Giza,Mouse,5,90
+2026-11-07,Cairo,Pen set,4,20
+2026-11-02,Giza,Desk lamp,4,120
+2026-11-02,Giza,Pen set,5,20
+2026-11-02,Cairo,Backpack,2,160
+2026-11-08,Alexandria,Desk lamp,6,120
+2026-11-02,Cairo,Mouse,2,90
+2026-11-05,Giza,Pen set,1,20
+2026-11-04,Giza,Mouse,4,90
+2026-11-02,Cairo,Notebook,2,45
+2026-11-07,Cairo,Mouse,1,90
+2026-11-04,Giza,Mouse,5,90
+2026-11-03,Alexandria,Desk lamp,4,120
+2026-11-03,Giza,Mouse,2,90
+2026-11-04,Cairo,Pen set,5,20
+2026-11-07,Cairo,Pen set,2,20
+2026-11-03,Alexandria,Mouse,4,90
+2026-11-06,Cairo,Desk lamp,4,120
+2026-11-02,Cairo,Notebook,1,45
+2026-11-04,Cairo,Mouse,6,90
+2026-11-04,Giza,Desk lamp,5,120
+2026-11-04,Alexandria,Desk lamp,2,120
+2026-11-03,Cairo,Notebook,4,45
+2026-11-07,Alexandria,Mouse,5,90
+2026-11-04,Cairo,Notebook,2,45
+2026-11-02,Giza,Notebook,4,45
+2026-11-03,Cairo,Desk lamp,1,120
+2026-11-04,Giza,Pen set,5,20
+2026-11-03,Cairo,Mouse,3,90
+2026-11-05,Giza,Pen set,6,20
+2026-11-06,Cairo,Mouse,5,90
+2026-11-02,Giza,Notebook,3,45
+2026-11-02,Cairo,Backpack,5,160
+2026-11-05,Cairo,Notebook,6,45
+2026-11-04,Cairo,Backpack,1,160
+2026-11-05,Alexandria,Notebook,3,45
+2026-11-07,Alexandria,Notebook,6,45
+2026-11-08,Giza,Pen set,3,20
+2026-11-07,Giza,Notebook,1,45
+2026-11-08,Cairo,Desk lamp,4,120
+2026-11-02,Alexandria,Mouse,6,90
+2026-11-05,Alexandria,Desk lamp,1,120
+2026-11-02,Cairo,Mouse,1,90
+2026-11-04,Giza,Notebook,6,45
+2026-11-05,Alexandria,Backpack,6,160
+2026-11-05,Giza,Mouse,4,90
+2026-11-02,Alexandria,Mouse,5,90
