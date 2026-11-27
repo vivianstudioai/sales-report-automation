@@ -1,0 +1,8 @@
+merged 4 files, 310 rows
+         source  orders  revenue
+sales_week1.csv      74    21375
+sales_week2.csv      60    20625
+sales_week3.csv      89    29500
+sales_week4.csv      87    27115
+total revenue: 98,615 | top product: Backpack
+saved sales_report.xlsx
