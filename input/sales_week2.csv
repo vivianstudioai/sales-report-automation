@@ -1,0 +1,61 @@
+date,region,product,qty,unit_price
+2026-11-13,Cairo,Backpack,4,160
+2026-11-10,Alexandria,Notebook,1,45
+2026-11-15,Alexandria,Desk lamp,6,120
+2026-11-11,Cairo,Desk lamp,3,120
+2026-11-10,Alexandria,Backpack,5,160
+2026-11-13,Cairo,Pen set,3,20
+2026-11-12,Cairo,Desk lamp,3,120
+2026-11-14,Giza,Desk lamp,2,120
+2026-11-15,Cairo,Desk lamp,2,120
+2026-11-10,Alexandria,Desk lamp,3,120
+2026-11-10,Cairo,Pen set,4,20
+2026-11-15,Cairo,Backpack,6,160
+2026-11-11,Cairo,Notebook,1,45
+2026-11-12,Giza,Desk lamp,2,120
+2026-11-12,Alexandria,Desk lamp,5,120
+2026-11-14,Giza,Desk lamp,6,120
+2026-11-12,Giza,Mouse,1,90
+2026-11-11,Alexandria,Notebook,1,45
+2026-11-13,Giza,Backpack,3,160
+2026-11-09,Alexandria,Mouse,2,90
+2026-11-12,Cairo,Desk lamp,1,120
+2026-11-10,Cairo,Backpack,1,160
+2026-11-12,Cairo,Notebook,6,45
+2026-11-14,Alexandria,Mouse,3,90
+2026-11-14,Cairo,Notebook,2,45
+2026-11-11,Cairo,Desk lamp,6,120
+2026-11-15,Giza,Notebook,5,45
+2026-11-10,Cairo,Notebook,3,45
+2026-11-13,Alexandria,Backpack,5,160
+2026-11-13,Cairo,Mouse,4,90
+2026-11-09,Giza,Pen set,6,20
+2026-11-10,Giza,Desk lamp,4,120
+2026-11-14,Cairo,Pen set,4,20
+2026-11-13,Alexandria,Mouse,5,90
+2026-11-12,Giza,Backpack,6,160
+2026-11-09,Alexandria,Pen set,6,20
+2026-11-10,Cairo,Notebook,4,45
+2026-11-11,Alexandria,Notebook,3,45
+2026-11-14,Cairo,Backpack,3,160
+2026-11-09,Cairo,Mouse,4,90
+2026-11-13,Giza,Backpack,3,160
+2026-11-09,Cairo,Desk lamp,1,120
+2026-11-15,Cairo,Desk lamp,2,120
+2026-11-11,Alexandria,Mouse,2,90
+2026-11-10,Alexandria,Desk lamp,6,120
+2026-11-15,Alexandria,Mouse,6,90
+2026-11-12,Alexandria,Desk lamp,6,120
+2026-11-15,Cairo,Notebook,4,45
+2026-11-13,Giza,Mouse,6,90
+2026-11-14,Cairo,Mouse,5,90
+2026-11-15,Alexandria,Mouse,3,90
+2026-11-14,Giza,Backpack,5,160
+2026-11-11,Cairo,Pen set,5,20
+2026-11-11,Alexandria,Mouse,4,90
+2026-11-12,Alexandria,Pen set,1,20
+2026-11-09,Alexandria,Mouse,4,90
+2026-11-13,Cairo,Notebook,5,45
+2026-11-13,Alexandria,Desk lamp,1,120
+2026-11-09,Alexandria,Desk lamp,2,120
+2026-11-13,Giza,Notebook,4,45
